@@ -9,7 +9,7 @@ Analista de Dados em formação, com base académica em Contabilidade e Auditori
       <a href="https://www.linkedin.com/in/etelvino-joaquim24">
          <img alt="Linkedln" title="Linkedln" src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=004182"/></a>
       <a href="etelvino.joaquim@outlook.com">
-         <img alt="Eamil" title="YouTube views" src="https://custom-icon-badges.demolab.com/badge/EMAIL-CONTACTAR-D14836?style=for-the-badge&logo=mail&logoColor=white&labelColor=B23121"/></a>
+         <img alt="Eamil" title="Email" src="https://custom-icon-badges.demolab.com/badge/EMAIL-CONTACTAR-D14836?style=for-the-badge&logo=mail&logoColor=white&labelColor=B23121"/></a>
    </p>
 
 ---
